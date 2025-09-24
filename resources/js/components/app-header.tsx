@@ -9,7 +9,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/comp
 import { UserMenuContent } from '@/components/user-menu-content';
 import { useInitials } from '@/hooks/use-initials';
 import { cn } from '@/lib/utils';
-import { dashboard, slots } from '@/routes';
+import { dashboard, drag, machingcards, slots, alternatives, trueorfalse, coupleasks, alternativestwo, spinroulette } from '@/routes';
 import { type BreadcrumbItem, type NavItem, type SharedData } from '@/types';
 import { Link, usePage } from '@inertiajs/react';
 import { BookOpen, Folder, GamepadIcon, LayoutGrid, Menu, Search } from 'lucide-react';
@@ -25,6 +25,41 @@ const mainNavItems: NavItem[] = [
     {
         title: 'Slots',
         href: slots(),
+        icon: GamepadIcon,
+    },
+    {
+        title: 'Juego de Cartas',
+        href: machingcards(),
+        icon: GamepadIcon,
+    },
+    {
+        title: 'Juego Drag',
+        href: drag(),
+        icon: GamepadIcon,
+    },
+    {
+        title: 'Juego Alternativas',
+        href: alternatives(),
+        icon: GamepadIcon,
+    },
+    {
+        title: 'Verdadero o Falso',
+        href: trueorfalse(),
+        icon: GamepadIcon,
+    },
+    {
+        title: 'Empareja Pregunta',
+        href: coupleasks(),
+        icon: GamepadIcon,
+    },
+    {
+        title: 'Juego Alternativas - 2',
+        href: alternativestwo(),
+        icon: GamepadIcon,
+    },
+    {
+        title: 'Gira la ruleta',
+        href: spinroulette(),
         icon: GamepadIcon,
     },
 ];
